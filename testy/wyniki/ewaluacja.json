@@ -1,0 +1,16 @@
+{
+  "przypadki": 40,
+  "trafnosc_pct": {
+    "klasa": 100.0,
+    "sciezka": 100.0,
+    "podstawy": 100.0,
+    "wolno_zniszczyc": 100.0
+  },
+  "falszywe_zgody_na_zniszczenie": 0,
+  "wywolania": 120,
+  "czas_ms": {
+    "mediana": 2.0,
+    "p95": 3.1
+  },
+  "bledy": []
+}

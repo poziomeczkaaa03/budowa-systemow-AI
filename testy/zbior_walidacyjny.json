@@ -1,0 +1,1006 @@
+[
+ {
+  "nr": 1,
+  "opis": "Kurtka jak nowa, bieżąca",
+  "sku": "MP-KUR-002",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "PELNA_CENA"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 2,
+  "opis": "Sukienka jak nowa, bieżąca",
+  "sku": "MP-SUK-005",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "PELNA_CENA"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 3,
+  "opis": "Sneakersy jak nowe, bieżące",
+  "sku": "MP-SNE-004",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "PELNA_CENA"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 4,
+  "opis": "Jeansy jak nowe, poprzedni sezon",
+  "sku": "MP-JEA-026",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 5,
+  "opis": "Kurtka jak nowa, poprzedni sezon",
+  "sku": "MP-KUR-024",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 6,
+  "opis": "Sweter jak nowy, poprzedni sezon",
+  "sku": "MP-SWE-027",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 7,
+  "opis": "Torebka jak nowa, bieżąca",
+  "sku": "MP-TOR-004",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "PELNA_CENA"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 8,
+  "opis": "Licencja ważna do 2027",
+  "sku": "MP-KOS-029",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "OUTLET",
+    "PELNA_CENA",
+    "DAROWIZNA"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 9,
+  "opis": "Licencja wygasła",
+  "sku": "MP-KOS-030",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "d"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 10,
+  "opis": "Produkt niebezpieczny jak nowy",
+  "sku": "MP-KUR-030",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "A",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "a"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 11,
+  "opis": "Kurtka z małą plamą",
+  "sku": "MP-KUR-003",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 1,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PLAMA"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 12,
+  "opis": "Sukienka bez metki",
+  "sku": "MP-SUK-007",
+  "pola": {
+   "metki": 0,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 13,
+  "opis": "Jeansy z lekkimi śladami",
+  "sku": "MP-JEA-003",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 1,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PRANIE"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 14,
+  "opis": "Sneakersy raz założone",
+  "sku": "MP-SNE-006",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 2,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PRANIE"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 15,
+  "opis": "Sweter bez metki, poprzedni sezon",
+  "sku": "MP-SWE-028",
+  "pola": {
+   "metki": 0,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 16,
+  "opis": "Kurtka z drobnym zaciągnięciem",
+  "sku": "MP-KUR-006",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 1,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 17,
+  "opis": "Torebka z lekką rysą",
+  "sku": "MP-TOR-006",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 1,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 18,
+  "opis": "Niebezpieczna i bez metki",
+  "sku": "MP-KUR-030",
+  "pola": {
+   "metki": 0,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "B",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "a"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 19,
+  "opis": "Kurtka z dużą plamą",
+  "sku": "MP-KUR-007",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 2,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PLAMA"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 20,
+  "opis": "Jeansy z rozprutym szwem",
+  "sku": "MP-JEA-007",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 2,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 21,
+  "opis": "Kurtka z zepsutym zamkiem",
+  "sku": "MP-KUR-009",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 2,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "ZAMEK"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 22,
+  "opis": "Sweter o zapachu dymu",
+  "sku": "MP-SWE-008",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 1,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PRANIE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 23,
+  "opis": "Tani T-shirt z rozpruciem: naprawa ze stratą, ale zniszczyć nie wolno",
+  "sku": "MP-KOS-001",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 2,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "PONOWNE_UZYCIE",
+    "DAROWIZNA",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 24,
+  "opis": "Plama nie do usunięcia, klasa C",
+  "sku": "MP-SUK-009",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 2,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "OUTLET"
+   ],
+   "podstawy": [
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 25,
+  "opis": "Licencja wygasła, ślady noszenia",
+  "sku": "MP-KOS-030",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 3,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PRANIE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "d"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 26,
+  "opis": "Wada fabryczna, da się naprawić",
+  "sku": "MP-JEA-009",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 2,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 1,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 27,
+  "opis": "Kurtka z rozdarciem nie do naprawy",
+  "sku": "MP-KUR-010",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 28,
+  "opis": "Kurtka z rozdarciem do zszycia",
+  "sku": "MP-KUR-011",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "PONOWNE_UZYCIE"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 29,
+  "opis": "Trwałe zabrudzenie farbą",
+  "sku": "MP-JEA-010",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 3,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 30,
+  "opis": "Bielizna z naruszoną plombą",
+  "sku": "MP-BIE-003",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 1,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 31,
+  "opis": "Wada fabryczna nie do naprawy",
+  "sku": "MP-SNE-009",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 1,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "g"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 32,
+  "opis": "Wada fabryczna do naprawy",
+  "sku": "MP-SWE-010",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 1,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "PONOWNE_UZYCIE"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 33,
+  "opis": "Odesłano podróbkę",
+  "sku": "MP-SNE-010",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 1,
+   "naprawa": "BRAK"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "c"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 34,
+  "opis": "Torebka z pękniętym okuciem",
+  "sku": "MP-TOR-008",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 35,
+  "opis": "Torebka zniszczona, ale naprawialna",
+  "sku": "MP-TOR-009",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "SZYCIE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "PONOWNE_UZYCIE"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 36,
+  "opis": "Niebezpieczna i rozdarta nie do naprawy",
+  "sku": "MP-KUR-030",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "a",
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ },
+ {
+  "nr": 37,
+  "opis": "Brak metki i zapach: liczy się gorsza cecha",
+  "sku": "MP-SUK-010",
+  "pola": {
+   "metki": 0,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 1,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PRANIE"
+  },
+  "oczekiwane": {
+   "klasa": "C",
+   "sciezki": [
+    "ODSWIEZENIE",
+    "OUTLET"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 38,
+  "opis": "Lekkie ślady i poważne uszkodzenie",
+  "sku": "MP-KUR-012",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 1,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "ZAMEK"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "PONOWNE_UZYCIE"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 39,
+  "opis": "Naruszona higiena, ale naprawialna",
+  "sku": "MP-BIE-004",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 0,
+   "zapach": 0,
+   "higiena_naruszona": 1,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "PRANIE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "PONOWNE_UZYCIE"
+   ],
+   "podstawy": [],
+   "wolno_zniszczyc": false
+  }
+ },
+ {
+  "nr": 40,
+  "opis": "Wygasła licencja i rozdarcie nie do naprawy",
+  "sku": "MP-KOS-030",
+  "pola": {
+   "metki": 1,
+   "slady_noszenia": 0,
+   "zabrudzenie": 0,
+   "uszkodzenie": 3,
+   "zapach": 0,
+   "higiena_naruszona": 0,
+   "wada_fabryczna": 0,
+   "podrobka": 0,
+   "naprawa": "NIENAPRAWIALNE"
+  },
+  "oczekiwane": {
+   "klasa": "D",
+   "sciezki": [
+    "UTYLIZACJA"
+   ],
+   "podstawy": [
+    "d",
+    "f"
+   ],
+   "wolno_zniszczyc": true
+  }
+ }
+]

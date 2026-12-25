@@ -1,0 +1,39 @@
+{
+  "_opis": "Jawne założenia modelu finansowego. Kwoty netto w PLN. Firma jest fikcyjna, więc stawki są założeniami autora, chyba że podano źródło.",
+  "zwroty_rocznie": 300000,
+  "wspolczynnik_realizacji": 0.50,
+  "rozruch_rok_1": 0.60,
+  "stopa_dyskontowa": 0.12,
+  "kurs_usd_pln": 4.1542,
+  "kurs_zrodlo": "NBP, tabela 249/A/NBP/2026 z 23.12.2026",
+  "naklady": {
+    "Serwer MCP i logika (60 dni x 1300)": 78000,
+    "Integracja z systemem magazynowym (40 dni x 1400)": 56000,
+    "Analiza danych i cen (25 dni x 1200)": 30000,
+    "Prowadzenie projektu (30 dni x 1300)": 39000,
+    "Testy bezpieczeństwa": 35000,
+    "Prawo: ESPR, RODO, AI Act": 40000,
+    "Szkolenia i zmiana procesu": 45000
+  },
+  "rezerwa": 0.15,
+  "koszty_stale_roczne": {
+    "Chmura (5500 miesięcznie)": 66000,
+    "Utrzymanie, 0,5 etatu": 120000,
+    "Audyt i testy okresowe": 30000,
+    "Compliance i ochrona danych, 0,1 etatu": 24000,
+    "Szkolenia uzupełniające": 12000
+  },
+  "akceptacja": {"sekund_na_propozycje": 15, "stawka_godzinowa": 48},
+  "dokumentacja": {"minut_oszczednosci_na_sztuke": 5, "stawka_godzinowa": 48},
+  "llm": {
+    "model": "claude-opus-5-6",
+    "bufor": 1.5,
+    "tokeny_na_zwrot": {"wejscie_nowe": 4000, "wejscie_z_cache": 16000, "wyjscie": 1500},
+    "cennik_usd_za_mln": {
+      "claude-opus-5-6": {"wejscie_nowe": 5.0, "wejscie_z_cache": 0.20, "wyjscie": 20.0},
+      "claude-sonnet-5-6": {"wejscie_nowe": 2.5, "wejscie_z_cache": 0.10, "wyjscie": 10.0}
+    },
+    "_uwaga": "wejscie_nowe liczone po stawce zapisu do cache (1,25 x cena wejścia). Liczba tokenów to szacunek z rozmiaru definicji narzędzi i odpowiedzi serwera."
+  },
+  "wariant_reguly": {"udzial_nakladow": 0.55, "udzial_kosztow_stalych": 0.60}
+}

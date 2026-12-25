@@ -1,0 +1,29 @@
+﻿klucz;wartosc;jednostka;opis
+przepakowanie;2.4;PLN/szt.;Nowe opakowanie i etykieta
+wysylka_sprzedaz;11.5;PLN/szt.;Kompletacja i wysyłka po ponownej sprzedaży
+prowizja_platnosci;0.015;udział;Prowizja operatora płatności od ceny netto
+magazyn_dzien;0.06;PLN/szt./dzień;Koszt miejsca magazynowego
+ponowny_zwrot_pelna;0.3;udział;Odsetek ponownych zwrotów przy cenie pełnej i odnowionej
+ponowny_zwrot_outlet;0.15;udział;Odsetek ponownych zwrotów w outlecie
+obsluga_zwrotu;9.0;PLN/szt.;Obsługa kolejnego zwrotu
+p_pelna_biezacy;0.86;prawdopod.;Szansa sprzedaży w 60 dni, kolekcja bieżąca, pełna cena
+p_pelna_poprzedni;0.38;prawdopod.;Szansa sprzedaży w 60 dni, poprzedni sezon, pełna cena
+odnowione_p;0.92;mnożnik;Korekta szansy sprzedaży dla produktu odnowionego
+odnowione_cena_B;0.85;mnożnik;Cena odnowionego produktu klasy B względem regularnej
+odnowione_cena_C;0.65;mnożnik;Cena odnowionego produktu klasy C względem regularnej
+naprawa_BRAK;1.5;PLN/szt.;Samo odświeżenie parą
+naprawa_PRANIE;6.5;PLN/szt.;Pranie lub czyszczenie
+naprawa_PLAMA;9.5;PLN/szt.;Usunięcie plamy
+naprawa_SZYCIE;13.0;PLN/szt.;Drobna naprawa krawiecka
+naprawa_ZAMEK;24.0;PLN/szt.;Wymiana zamka
+outlet_obsluga;3.2;PLN/szt.;Zdjęcia i opis w outlecie
+darowizna_logistyka;1.8;PLN/szt.;Pakowanie i transport do organizacji
+wartosc_darowizny_A;0.8;udział;Wartość klasy A względem kosztu zakupu (podstawa VAT)
+wartosc_darowizny_B;0.5;udział;Wartość klasy B względem kosztu zakupu (podstawa VAT)
+wartosc_darowizny_C;0.25;udział;Wartość klasy C względem kosztu zakupu (podstawa VAT)
+wartosc_darowizny_D;0.0;udział;Wartość klasy D względem kosztu zakupu (podstawa VAT)
+ponowne_uzycie_przychod_kg;1.2;PLN/kg;Cena skupu do przygotowania do ponownego użycia
+ponowne_uzycie_transport;0.9;PLN/szt.;Transport do operatora ponownego użycia
+recykling_kg;1.1;PLN/kg;Opłata za recykling włókien
+utylizacja_dokumentacja;2.5;PLN/szt.;Protokół i archiwizacja dokumentów przez 5 lat
+odtworzenie_logistyka;7.5;PLN/szt.;Transport, opakowanie i magazyn produktu zastępczego

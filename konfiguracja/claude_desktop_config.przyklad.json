@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "modna_petla": {
+      "command": "/PEŁNA/ŚCIEŻKA/DO/uv",
+      "args": ["--directory", "/PEŁNA/ŚCIEŻKA/DO/modna_petla", "run", "--no-dev", "python", "-m", "modna_petla.serwer"],
+      "env": {"UV_PROJECT_ENVIRONMENT": "/PEŁNA/ŚCIEŻKA/DO/.venvs/modna-petla"}
+    }
+  }
+}

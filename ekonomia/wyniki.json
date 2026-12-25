@@ -1,0 +1,344 @@
+{
+  "proba": {
+    "proba": 3000,
+    "marza_na_zwrot": {
+      "obecna": 53.61395666666685,
+      "reguly": 58.60454000000034,
+      "agent": 59.41545000000045
+    },
+    "udzial_do_agenta": 0.469,
+    "udzial_zmienionych": 0.37366666666666665,
+    "udzial_zniszczonych": 0.03233333333333333,
+    "grupy": {
+      "A, bieżący sezon": {
+        "sztuk": 1593,
+        "obecna": 76.49775266792217,
+        "agent": 76.49775266792217
+      },
+      "A, poprzedni sezon": {
+        "sztuk": 545,
+        "obecna": 28.671045871559674,
+        "agent": 45.49840366972475
+      },
+      "B, bieżący sezon": {
+        "sztuk": 395,
+        "obecna": 32.003139240506336,
+        "agent": 48.60184810126585
+      },
+      "B, poprzedni sezon": {
+        "sztuk": 134,
+        "obecna": 29.74574626865673,
+        "agent": 38.26932835820896
+      },
+      "C, bieżący sezon": {
+        "sztuk": 167,
+        "obecna": 31.03017964071856,
+        "agent": 33.86089820359281
+      },
+      "C, poprzedni sezon": {
+        "sztuk": 63,
+        "obecna": 28.06984126984127,
+        "agent": 29.056984126984137
+      },
+      "D, bieżący sezon": {
+        "sztuk": 84,
+        "obecna": -2.215595238095239,
+        "agent": -2.215595238095239
+      },
+      "D, poprzedni sezon": {
+        "sztuk": 19,
+        "obecna": -1.9089473684210525,
+        "agent": -1.9089473684210525
+      }
+    }
+  },
+  "bazowy": {
+    "naklady": 371450.0,
+    "opex": 326782.776012,
+    "koszty_roczne": {
+      "Koszty stałe": 252000,
+      "Model językowy": 46642.776011999995,
+      "Akceptacja przez ludzi": 28140.0
+    },
+    "potencjal": 1740448.000000079,
+    "korzysc_marza": 870224.0000000395,
+    "korzysc_dokumentacja": 38800.0,
+    "korzysc_roczna": 909024.0000000395,
+    "przeplywy": [
+      -371450.0,
+      218631.62398802367,
+      582241.2239880394,
+      582241.2239880394
+    ],
+    "npv": 702343.7488506315,
+    "okres_zwrotu_lat": 1.2624657439493079,
+    "tco_3_lata": 1351798.328036,
+    "roi_3_lata": 0.7483838757471528,
+    "zwroty_do_agenta": 140700.0,
+    "koszt_na_zwrot_agenta": 2.322549936119403,
+    "llm_na_zwrot": 0.33150515999999997
+  },
+  "warianty": {
+    "Agent": {
+      "naklady": 371450.0,
+      "opex": 326782.776012,
+      "koszty_roczne": {
+        "Koszty stałe": 252000,
+        "Model językowy": 46642.776011999995,
+        "Akceptacja przez ludzi": 28140.0
+      },
+      "potencjal": 1740448.000000079,
+      "korzysc_marza": 870224.0000000395,
+      "korzysc_dokumentacja": 38800.0,
+      "korzysc_roczna": 909024.0000000395,
+      "przeplywy": [
+        -371450.0,
+        218631.62398802367,
+        582241.2239880394,
+        582241.2239880394
+      ],
+      "npv": 702343.7488506315,
+      "okres_zwrotu_lat": 1.2624657439493079,
+      "tco_3_lata": 1351798.328036,
+      "roi_3_lata": 0.7483838757471528,
+      "zwroty_do_agenta": 140700.0,
+      "koszt_na_zwrot_agenta": 2.322549936119403,
+      "llm_na_zwrot": 0.33150515999999997
+    },
+    "Same reguły": {
+      "naklady": 204297.50000000003,
+      "opex": 151200.0,
+      "koszty_roczne": {
+        "Koszty stałe": 151200.0,
+        "Model językowy": 0,
+        "Akceptacja przez ludzi": 0
+      },
+      "potencjal": 1497175.0000000468,
+      "korzysc_marza": 748587.5000000234,
+      "korzysc_dokumentacja": 0,
+      "korzysc_roczna": 748587.5000000234,
+      "przeplywy": [
+        -204297.50000000003,
+        297952.500000014,
+        597387.5000000234,
+        597387.5000000234
+      ],
+      "npv": 963173.7981733348,
+      "okres_zwrotu_lat": 0.6856713737927703,
+      "tco_3_lata": 657897.5,
+      "roi_3_lata": 1.958405374697519,
+      "zwroty_do_agenta": 140700.0,
+      "koszt_na_zwrot_agenta": 1.0746268656716418,
+      "llm_na_zwrot": 0.33150515999999997
+    }
+  },
+  "scenariusze": {
+    "Pesymistyczny": {
+      "naklady": 482884.99999999994,
+      "opex": 314318.98001,
+      "koszty_roczne": {
+        "Koszty stałe": 252000,
+        "Model językowy": 38868.98001,
+        "Akceptacja przez ludzi": 23450.0
+      },
+      "potencjal": 1450373.333333399,
+      "korzysc_marza": 435112.0000000197,
+      "korzysc_dokumentacja": 32333.333333333332,
+      "korzysc_roczna": 467445.333333353,
+      "przeplywy": [
+        -482884.99999999994,
+        -127340.84667665878,
+        153126.353323353,
+        153126.353323353
+      ],
+      "npv": -365518.47945637954,
+      "okres_zwrotu_lat": null,
+      "tco_3_lata": 1425841.94003,
+      "roi_3_lata": -0.21318852496620855,
+      "zwroty_do_agenta": 117250.0,
+      "koszt_na_zwrot_agenta": 2.6807588913432836,
+      "llm_na_zwrot": 0.33150515999999997
+    },
+    "Bazowy": {
+      "naklady": 371450.0,
+      "opex": 326782.776012,
+      "koszty_roczne": {
+        "Koszty stałe": 252000,
+        "Model językowy": 46642.776011999995,
+        "Akceptacja przez ludzi": 28140.0
+      },
+      "potencjal": 1740448.000000079,
+      "korzysc_marza": 870224.0000000395,
+      "korzysc_dokumentacja": 38800.0,
+      "korzysc_roczna": 909024.0000000395,
+      "przeplywy": [
+        -371450.0,
+        218631.62398802367,
+        582241.2239880394,
+        582241.2239880394
+      ],
+      "npv": 702343.7488506315,
+      "okres_zwrotu_lat": 1.2624657439493079,
+      "tco_3_lata": 1351798.328036,
+      "roi_3_lata": 0.7483838757471528,
+      "zwroty_do_agenta": 140700.0,
+      "koszt_na_zwrot_agenta": 2.322549936119403,
+      "llm_na_zwrot": 0.33150515999999997
+    },
+    "Optymistyczny": {
+      "naklady": 371450.0,
+      "opex": 339246.572014,
+      "koszty_roczne": {
+        "Koszty stałe": 252000,
+        "Model językowy": 54416.572014,
+        "Akceptacja przez ludzi": 32830.0
+      },
+      "potencjal": 2030522.6666667587,
+      "korzysc_marza": 1319839.7333333932,
+      "korzysc_dokumentacja": 45266.66666666666,
+      "korzysc_roczna": 1365106.40000006,
+      "przeplywy": [
+        -371450.0,
+        479817.26798603596,
+        1025859.82798606,
+        1025859.82798606
+      ],
+      "npv": 1604954.2116693025,
+      "okres_zwrotu_lat": 0.7741488787160745,
+      "tco_3_lata": 1389189.7160419999,
+      "roi_3_lata": 1.55492579524167,
+      "zwroty_do_agenta": 164150.0,
+      "koszt_na_zwrot_agenta": 2.0666863966737736,
+      "llm_na_zwrot": 0.33150515999999997
+    }
+  },
+  "wrazliwosc": [
+    {
+      "czynnik": "Współczynnik realizacji: 30% / 70%",
+      "npv_gorzej": -9391.02228642673,
+      "npv_lepiej": 1414078.51998769
+    },
+    {
+      "czynnik": "Liczba zwrotów: 200 tys. / 400 tys.",
+      "npv_gorzej": 142658.672703142,
+      "npv_lepiej": 1262028.8249981205
+    },
+    {
+      "czynnik": "Rozruch w roku 1: 30% / 80%",
+      "npv_gorzej": 458855.17742204963,
+      "npv_lepiej": 864669.4631363531
+    },
+    {
+      "czynnik": "Koszty stałe: +30% / -30%",
+      "npv_gorzej": 520765.3049730807,
+      "npv_lepiej": 883922.1927281825
+    },
+    {
+      "czynnik": "Koszt modelu: x3 / x0,5",
+      "npv_gorzej": 478287.5931260781,
+      "npv_lepiej": 758357.7877817701
+    },
+    {
+      "czynnik": "Nakłady: +40% / -20%",
+      "npv_gorzej": 553763.7488506316,
+      "npv_lepiej": 776633.7488506315
+    },
+    {
+      "czynnik": "Czas akceptacji: x3 / x0,5",
+      "npv_gorzej": 567168.6850751215,
+      "npv_lepiej": 736137.5147945092
+    }
+  ],
+  "macierz_npv": {
+    "realizacja": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "wolumen": [
+      100000,
+      200000,
+      300000,
+      400000
+    ],
+    "npv": [
+      [
+        -772893.7890128763,
+        -569076.0984339162,
+        -365258.4078549558,
+        -161440.71727599582
+      ],
+      [
+        -654271.3271567,
+        -331831.1747215634,
+        -9391.02228642673,
+        313049.13014870987
+      ],
+      [
+        -535648.8653005236,
+        -94586.25100921061,
+        346476.3632821026,
+        787538.9775734155
+      ],
+      [
+        -417026.40344434726,
+        142658.672703142,
+        702343.7488506315,
+        1262028.8249981205
+      ],
+      [
+        -298403.9415881708,
+        379903.5964154948,
+        1058211.134419161,
+        1736518.6724228265
+      ],
+      [
+        -179781.47973199456,
+        617148.5201278474,
+        1414078.51998769,
+        2211008.5198475313
+      ]
+    ]
+  },
+  "progi": {
+    "wspolczynnik_realizacji": 0.30263891063560766,
+    "zwroty_rocznie": 174510.90286610601
+  },
+  "test_klasy_a_932": {
+    "naklady": 371450.0,
+    "opex": 300724.7535760299,
+    "koszty_roczne": {
+      "Koszty stałe": 252000,
+      "Model językowy": 30390.12308023947,
+      "Akceptacja przez ludzi": 18334.630495790458
+    },
+    "potencjal": 1394193.6270296169,
+    "korzysc_marza": 697096.8135148084,
+    "korzysc_dokumentacja": 9182.366589327139,
+    "korzysc_roczna": 706279.1801041355,
+    "przeplywy": [
+      -371450.0,
+      123042.75448645139,
+      405554.4265281056,
+      405554.4265281056
+    ],
+    "npv": 350380.73827796755,
+    "okres_zwrotu_lat": 1.612512721510965,
+    "tco_3_lata": 1273624.2607280896,
+    "roi_3_lata": 0.4418113135038623,
+    "zwroty_do_agenta": 91673.15247895228,
+    "koszt_na_zwrot_agenta": 3.2804015728058973,
+    "llm_na_zwrot": 0.33150515999999997
+  },
+  "bramka_agenta": {
+    "rocznie": 127564.69294267536,
+    "na_zwrot": 0.9066431623502158
+  },
+  "llm_na_zwrot": {
+    "claude-opus-5-6": 0.33150515999999997,
+    "claude-sonnet-5-6": 0.16575257999999998
+  }
+}
